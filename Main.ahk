@@ -17,10 +17,11 @@ SetTitleMatchMode "RegEx"
 
 ; Show web search bars
 >^O Up:: ShowSearchBar(Open) ; 'Right Control + O' => Open URL
->^E Up:: ShowSearchBar(Ecosia) ; 'Right Control + E' => Ecosia
+>^E Up:: ShowSearchBar(Ecosia, Edge) ; 'Right Control + E' => Ecosia in Edge
 >^D Up:: ShowSearchBar(DuckDuckGo) ; 'Right Control + D' => DuckDuckGo
+>^Q Up:: ShowSearchBar(Qwant, , True) ; 'Right ontrol + Q' => Qwant
 >^G Up:: ShowSearchBar(Google) ; 'Right ontrol + G' => Google
 >^T Up:: ShowSearchBar(Translate) ; 'Right ontrol + T' => Google Translate
->^X Up:: ShowSearchBar(XE) ; 'Right ontrol + X' => XE
+>^X Up:: ShowSearchBar(Oanda) ; 'Right ontrol + X' => Exchange rate
 >^I Up:: ShowSearchBar(Images, , True) ; 'Right Control + I' => Google Images, default in private mode
->^Y Up:: ShowSearchBar(YouTube) ; 'Right Control + Y' => YouTube in Edge
+>^Y Up:: ShowSearchBar(YouTube) ; 'Right Control + Y' => YouTube

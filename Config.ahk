@@ -45,6 +45,12 @@ DuckDuckGo := Website(
     "duckduckgo.com/?q=" . TermTemplate
 )
 
+Qwant := Website(
+    "Qwant",
+    "https://www.qwant.com",
+    "https://www.qwant.com?q=" . TermTemplate
+)
+
 Google := Website(
     "Google",
     "https://www.google.com",
@@ -57,10 +63,10 @@ Translate := Website(
     "https://translate.google.com.mx/?hl=" . TargetLang . "&sl=auto&tl=" . TargetLang . "&text=" . TermTemplate . "&op=translate"
 )
 
-XE := Website(
-    "XE",
-    "https://www.xe.com",
-    "https://www.xe.com/es/currencyconverter/convert/?Amount=" . TermTemplate . "&From=" . StrUpper(SourceCurrency) . "&To=" . StrUpper(TargetCurrency)
+Oanda := Website(
+    "Oanda",
+    "https://www.oanda.com/currency-converter/es/?from=USD&to=USD&amount=1",
+    "https://www.oanda.com/currency-converter/es/?from=" . SourceCurrency . "&to=" . TargetCurrency . "&amount=" . TermTemplate,
 )
 
 Images := Website(
