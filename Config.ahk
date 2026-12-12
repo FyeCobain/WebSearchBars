@@ -51,6 +51,12 @@ Qwant := Website(
     "https://www.qwant.com?q=" . TermTemplate
 )
 
+Bing := Website(
+    "Bing",
+    "https://www.bing.com",
+    "https://www.bing.com?q=" . TermTemplate
+)
+
 Google := Website(
     "Google",
     "https://www.google.com",

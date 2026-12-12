@@ -19,9 +19,10 @@ SetTitleMatchMode "RegEx"
 >^O Up:: ShowSearchBar(Open) ; 'Right Control + O' => Open URL
 >^E Up:: ShowSearchBar(Ecosia, Edge) ; 'Right Control + E' => Ecosia in Edge
 >^D Up:: ShowSearchBar(DuckDuckGo) ; 'Right Control + D' => DuckDuckGo
->^Q Up:: ShowSearchBar(Qwant, , True) ; 'Right ontrol + Q' => Qwant
+>^Q Up:: ShowSearchBar(Qwant, , True) ; 'Right ontrol + Q' => Qwant in private mode
+>^B Up:: ShowSearchBar(Bing) ; 'Right ontrol + B' => Bing
 >^G Up:: ShowSearchBar(Google) ; 'Right ontrol + G' => Google
 >^T Up:: ShowSearchBar(Translate) ; 'Right ontrol + T' => Google Translate
 >^X Up:: ShowSearchBar(Oanda) ; 'Right ontrol + X' => Exchange rate
->^I Up:: ShowSearchBar(Images, , True) ; 'Right Control + I' => Google Images, default in private mode
+>^I Up:: ShowSearchBar(Images, , True) ; 'Right Control + I' => Google Images in private mode
 >^Y Up:: ShowSearchBar(YouTube) ; 'Right Control + Y' => YouTube
