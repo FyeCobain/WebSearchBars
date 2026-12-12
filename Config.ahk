@@ -71,7 +71,7 @@ Translate := Website(
 
 Oanda := Website(
     "Oanda",
-    "https://www.oanda.com/currency-converter/es/?from=USD&to=USD&amount=1",
+    "https://www.oanda.com/currency-converter/es/?from=USD&to=" . TargetCurrency . "&amount=1",
     "https://www.oanda.com/currency-converter/es/?from=" . SourceCurrency . "&to=" . TargetCurrency . "&amount=" . TermTemplate,
 )
 
